@@ -1,0 +1,11 @@
+background-img(https://images.pexels.com/photos/7574347/pexels-photo-7574347.jpeg){
+    backgroud-size:cover;
+    background-repeat:only-child;
+    background-colour:red;
+}
+img{
+    height: 400px;
+    width: 400px;
+}
+
+    
